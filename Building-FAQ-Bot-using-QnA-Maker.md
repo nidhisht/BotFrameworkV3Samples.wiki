@@ -1,8 +1,11 @@
 # Getting Started
 
 Knowledge base is information in the form of question and answer pair.
+
 **Knowledge base** is the collection of question and answer pair.
-**Azure QnA Service** is a REST API wraps the knowledge base and expose to other services
+
+**Azure QnA Service** is a REST API wraps the knowledge base and expose to other services.
+
 **Azure Bot Service** helps to build and manage Bot from one place.
 
 
